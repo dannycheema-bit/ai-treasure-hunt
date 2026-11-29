@@ -1,4 +1,4 @@
-"""Daily progress check for the two Q4 2026 crypto experiments. Read-only: it never
+"""Daily progress check for the Q4 2026 crypto experiments and the Visser risk-monitor trigger test. Read-only: it never
 touches start prices, rules or results. Interim numbers are NOT the score; the Visser test
 is scored once, after 2026-12-31 (see visser_crypto_verticals/PREREGISTRATION.md).
 
@@ -38,6 +38,31 @@ def latest_prices(all_rows):
     return prices
 
 
+TRIGGER = {  # frozen in ../visser_risk_monitor_trigger_2026-11-27/PREREGISTRATION.md
+    "start_date": "2026-11-27", "start": 7297.49, "low": 6910.39,
+    "score_date": "2027-02-25", "supported": 0.09,
+}
+
+
+def trigger_check():
+    """Interim view of the risk-monitor trigger test (S&P 500 vs the frozen start)."""
+    import yfinance as yf
+    h = yf.Ticker("^GSPC").history(start=TRIGGER["start_date"], auto_adjust=False)["Close"]
+    if not h.empty:
+        h.index = h.index.tz_localize(None)
+    h = h[(h.index > TRIGGER["start_date"]) & (h.index <= TRIGGER["score_date"])]
+    if h.empty:
+        return ["\nRisk-monitor trigger test (S&P from 27 Nov): no sessions yet."]
+    last, ret = float(h.iloc[-1]), float(h.iloc[-1]) / TRIGGER["start"] - 1
+    low_close = float(h.min())
+    broke = low_close < TRIGGER["low"]
+    return [f"\nRisk-monitor trigger test (S&P from 27 Nov; scored after {TRIGGER['score_date']})",
+            f"  day {len(h)} of 60 ({h.index[-1]:%Y-%m-%d}): S&P {last:,.2f}, {ret:+.2%} "
+            f"(supported needs {TRIGGER['supported']:+.0%})",
+            f"  lowest close since start {low_close:,.2f}; "
+            + ("BROKE the 20 Nov low (failure mode)" if broke else "20 Nov low (6,910.39) intact")]
+
+
 def main():
     now = datetime.now(timezone.utc)
     all_rows = [r for f in BASKETS.values() for r in rows(f)]
@@ -68,6 +93,10 @@ def main():
         log.append({"checked_utc": now.isoformat(timespec="minutes"), "basket": label,
                     "priced": len(rets), "basket_return": round(basket, 6),
                     "btc_return": round(btc, 6), "gap_pp": round((basket - btc) * 100, 2)})
+    try:
+        out += trigger_check()
+    except Exception as e:  # never let the add-on break the crypto check
+        out.append(f"\nRisk-monitor trigger test: check failed ({e})")
     if log:
         hist = Path(__file__).parent / "history.csv"
         new = not hist.exists()
