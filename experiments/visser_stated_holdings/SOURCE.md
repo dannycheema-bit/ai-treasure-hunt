@@ -4,6 +4,10 @@ This is a log of what Visser has **said** about his own positions in public vide
 portfolio: there is no regulatory filing, and his indices are research universes, not holdings. Each entry
 is dated by the date the source was **posted**, which may be later than the date it was recorded.
 
+## 2026-11-27: Weekly video "112726" (his channel), see ../visser_weekly_2026-11-27/SOURCE.md
+- On the 25 Nov panic he "threw in a few bids", not in SPY or QQQ but "some of the other things" (~25:20). Names not given.
+- Will add "more risk" on a Zweig breadth thrust combined with the risk-monitor panic reading (~27:00).
+
 ## 2026-11-23: "Candlestick Reversal Patterns" (his channel), see ../visser_candlestick_2026-11-23/SOURCE.md
 - **Trading small long positions** on a possible bottom (~01:40, ~07:50). Names not given. QQQ still below its 200-day,
   against his 17 Nov rule (which allowed buying on panic days).
