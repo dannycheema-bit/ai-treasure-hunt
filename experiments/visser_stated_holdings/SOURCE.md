@@ -4,6 +4,12 @@ This is a log of what Visser has **said** about his own positions in public vide
 portfolio: there is no regulatory filing, and his indices are research universes, not holdings. Each entry
 is dated by the date the source was **posted**, which may be later than the date it was recorded.
 
+## 2026-12-01: Tuesday update "120126" (his channel), see ../visser_tuesday_2026-12-01/SOURCE.md
+- **Trading long** in semis (SMH), the **DRAM** memory ETF and the **LASR** optical ETF: "these are the ones that I'm
+  picking at" (06:42-06:49). Not clear whether he holds the ETFs or names within them. QQQ is still below its 200-day,
+  against his 17 Nov rule.
+- Will turn to single names if the market keeps stabilising (22:23).
+
 ## 2026-11-27: Weekly video "112726" (his channel), see ../visser_weekly_2026-11-27/SOURCE.md
 - On the 25 Nov panic he "threw in a few bids", not in SPY or QQQ but "some of the other things" (~25:20). Names not given.
 - Will add "more risk" on a Zweig breadth thrust combined with the risk-monitor panic reading (~27:00).
