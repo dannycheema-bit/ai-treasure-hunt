@@ -41,11 +41,28 @@ def report_event(tk, t):
     return {"ts": ts, "eps_surprise_pct": ed.iloc[0].get("Surprise(%)")}
 
 
+def total_revenue(q):
+    """Scoring-time data fix (2026-12-08): Yahoo stopped returning the "Total Revenue" row.
+    Rebuild it as Gross Profit + Cost Of Revenue; use Operating Revenue where either is missing."""
+    if q is None:
+        return None
+    if "Total Revenue" in q.index:
+        return q.loc["Total Revenue"]
+    rebuilt = None
+    if "Gross Profit" in q.index and "Cost Of Revenue" in q.index:
+        rebuilt = q.loc["Gross Profit"] + q.loc["Cost Of Revenue"]
+    if "Operating Revenue" in q.index:
+        op = q.loc["Operating Revenue"]
+        rebuilt = op if rebuilt is None else rebuilt.fillna(op)
+    return rebuilt
+
+
 def revenue_surprise(tk, t, report_ts):
     q = tk.quarterly_income_stmt
-    if q is None or "Total Revenue" not in q.index:
+    rev = total_revenue(q)
+    if rev is None:
         return None, "no revenue line"
-    rev = q.loc["Total Revenue"].dropna()
+    rev = rev.dropna()
     rev = rev[(rev.index > pd.Timestamp("2026-06-30")) & (rev.index < report_ts.tz_localize(None))]
     est = ((FROZEN.get(t) or {}).get("0q") or {}).get("avg")
     if rev.empty or not est:
