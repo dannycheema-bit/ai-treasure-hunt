@@ -4,8 +4,11 @@ Jordi Visser's YouTube channel, titled only "120126" (probably unlisted). About 
 
 Captured 2026-12-01. Transcript: `transcript.txt` (auto-captions; local only). Recorded on Tue 1 Dec at about 2pm ET,
 from Maine. Slides not seen. Caption notes: "Jensen Yuong" = Jensen Huang; "Zag thrust" = Zweig breadth thrust;
-"Laser" = the LASR optical ETF; "DRAM" = the DRAM memory ETF; "Coot reports" = CFTC COT reports; "Bessant" = Bessent;
+"Laser" = the LAZR optical ETF; "DRAM" = the DRAM memory ETF; "Coot reports" = CFTC COT reports; "Bessant" = Bessent;
 "Johnson red book" = Johnson Redbook.
+
+**Correction (13 Dec):** this note first gave the optical ETF as LASR, which is nLIGHT, a single company. LAZR (Tema Photonics
+& Optical ETF) fits his description. Claims 8 and 9 and the 25 Nov low were rechecked on LAZR and still hold.
 
 ## Main message
 The odds of a **V-bottom** keep rising. The 20 Nov low came the trading day before Jensen Huang was reinstated, the
@@ -34,8 +37,8 @@ there". Credit, equity, dispersion and rates/macro are improving; factor/breadth
 | 5 | More than 50% of the fall made back | 08:43 | **Confirmed:** 55% at the close |
 | 6 | RSP held, gapped back and trades near its all-time high | 03:13 | **Mostly:** 2.1% below its 4 Nov high. Closed 0.3% below its 200-day on 20 Nov (207.44 vs 208.14), then gapped back above on 23 Nov |
 | 7 | SMH retest took out the 20 Nov low; new island bottom, gap at about 440 | 05:30, 06:00 | **Confirmed:** 25 Nov low 393.88 below the 20 Nov low 396.85; 30 Nov opened above the 27 Nov high (440.27) and has not filled the gap. SMH is still 11% below its 200-day |
-| 8 | DRAM island bottom and above its 20-day; LASR island bottom | 06:27, 06:38 | **Confirmed:** both gapped up on 30 Nov above the 27 Nov highs; DRAM 6% above its 20-day |
-| 9 | "Back above the highs" of the 5 Nov panic day | 07:07 | **Only for DRAM and LASR,** probably the chart on screen. Not for the S&P, QQQ or SMH |
+| 8 | DRAM island bottom and above its 20-day; LAZR island bottom | 06:27, 06:38 | **Confirmed:** both gapped up on 30 Nov above the 27 Nov highs; DRAM 6% above its 20-day |
+| 9 | "Back above the highs" of the 5 Nov panic day | 07:07 | **Only for DRAM and LAZR,** probably the chart on screen. Not for the S&P, QQQ or SMH |
 | 10 | Dollar making new highs | 14:27 | **Confirmed:** DXY 104.70, highest close since March 2025 |
 | 11 | Real 2-year yields at new highs | 15:22 | **Not on our proxy:** 5-year TIPS 2.58% on 27 Nov and 2.69% on 1 Dec, vs 2.73% on 28 Sep. It made a new high two days later (2.77% on 3 Dec) |
 | 12 | Aussie-yen: the best close for the Aussie in about two weeks | 16:15 | **Confirmed:** AUDJPY 106.60, highest close since 18 Nov |
@@ -54,14 +57,14 @@ there". Credit, equity, dispersion and rates/macro are improving; factor/breadth
 - **Disinflation from AI** in the second half of 2027, possibly from April if oil stays down.
 
 ## Stated holdings
-- Trading **from the long side in the semis (SMH), the DRAM memory ETF and the LASR optical ETF**, "picking at" them
+- Trading **from the long side in the semis (SMH), the DRAM memory ETF and the LAZR optical ETF**, "picking at" them
   (06:42-06:49). It is not clear whether he trades the ETFs or names within them.
 - Will focus more on single names if things keep stabilising.
 
 ## Our read
 - His tape data are accurate. The one miss was "real 2-year yields at new highs": our proxy was 2.69% on 1 Dec, still
   below the September high. It made a new high on 3 Dec (2.77%), so he was early by two days.
-- The case rests on the retest. It held for the S&P and RSP but not for SMH, DRAM or LASR, which all made new lows on
+- The case rests on the retest. It held for the S&P and RSP but not for SMH, DRAM or LAZR, which all made new lows on
   25 Nov before gapping up. His V-bottom statistics apply to the S&P, not to the semis he trades.
 - **QQQ is still 2.2% below its 200-day** (669.61 vs 684.31), the 17 Nov rule for no long trading. He is now trading long
   semis, memory and optical ETFs anyway. This is the same drift as 23 Nov, and he does not mention the rule.

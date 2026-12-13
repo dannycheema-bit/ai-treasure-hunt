@@ -4,7 +4,7 @@ Jordi Visser's YouTube channel, titled only "120426". About 48 minutes. https://
 
 Captured 2026-12-06. Transcript: `transcript.txt` (auto-captions; local only). Probably recorded on Fri 4 Dec after the close, from
 Maine (he refers to "today's close" at 39:20). Slides not seen. Caption notes: "Jensen Yuong" = Jensen
-Huang; "Grockbot" = his agent tool; "Warch" = Warsh; "Marvel" = Marvell; "Laser" = the LASR optical ETF.
+Huang; "Grockbot" = his agent tool; "Warch" = Warsh; "Marvel" = Marvell; "Laser" = the LAZR optical ETF.
 
 ## Main message
 - **Bitcoin (first ~20 minutes):** the quantum-cryptography scare was a "rational" capitulation. Anthropic's
