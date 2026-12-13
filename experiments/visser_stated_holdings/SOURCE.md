@@ -4,6 +4,13 @@ This is a log of what Visser has **said** about his own positions in public vide
 portfolio: there is no regulatory filing, and his indices are research universes, not holdings. Each entry
 is dated by the date the source was **posted**, which may be later than the date it was recorded.
 
+## 2026-12-04: Weekly video "120426" (his channel), see ../visser_weekly_2026-12-04/SOURCE.md
+- **Bitcoin: "did buy a little bit this week"** as it broke down, "almost like a rebalancing" (12:07). Small, so
+  consistent with his rule of no "size" below the 200-week MA, which Bitcoin is under.
+- Says he had **stopped out of "a bunch"** of the crypto added after the summer break above the 200-day, as it fell
+  (10:56-11:06). Date and exact trigger not given; not in the earlier videos logged here.
+- Bought "a good amount" of AI names from about 28 Oct down (17:20). Names not given.
+
 ## 2026-12-01: Tuesday update "120126" (his channel), see ../visser_tuesday_2026-12-01/SOURCE.md
 - **Trading long** in semis (SMH), the **DRAM** memory ETF and the **LASR** optical ETF: "these are the ones that I'm
   picking at" (06:42-06:49). Not clear whether he holds the ETFs or names within them. QQQ is still below its 200-day,
