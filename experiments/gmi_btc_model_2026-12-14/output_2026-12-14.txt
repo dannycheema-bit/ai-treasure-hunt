@@ -1,0 +1,55 @@
+market-price 2009-01-03 2026-12-09 6550
+market-cap 2009-01-03 2026-12-09 940369
+n-unique-addresses 2009-01-03 2026-12-08 6518
+estimated-transaction-volume-usd 2010-08-28 2026-12-08 5925
+estimated-transaction-volume 2010-08-28 2026-12-08 5925
+
+--- correlations with log market cap
+Metcalfe (users x $ value)   levels 0.981   12m changes 0.878   1m changes 0.587
+Users only (squared)         levels 0.911   12m changes 0.563   1m changes 0.550
+Time trend only              levels 0.980   12m changes 0.420   1m changes 0.238
+
+--- walk-forward (fit on past only), month ends from 2015
+
+horizon 6m: all months n=137 median +29% positive 66%
+  Metcalfe (users x $ value)   rank corr z vs return -0.56 | z<-1: n=6 med +45% pos 100% worst +27% | -1..0: n=21 med +53% pos 86% worst -17% | z>0: n=110 med +18% pos 61% worst -58%
+  Users only (squared)         rank corr z vs return -0.57 | z<-1: n=13 med +45% pos 85% worst -9% | -1..0: n=13 med +71% pos 100% worst +39% | z>0: n=111 med +18% pos 60% worst -58%
+  Time trend only              rank corr z vs return -0.40 | z<-1: n=15 med +45% pos 87% worst -9% | -1..0: n=74 med +43% pos 82% worst -48% | z>0: n=48 med -15% pos 35% worst -58%
+  Price vs 10m average         rank corr z vs return +0.13 | z<-1: n=21 med +27% pos 67% worst -48% | -1..0: n=53 med +17% pos 58% worst -58% | z>0: n=63 med +41% pos 73% worst -51%
+
+horizon 12m: all months n=131 median +71% positive 73%
+  Metcalfe (users x $ value)   rank corr z vs return -0.64 | z<-1: n=6 med +134% pos 100% worst +66% | -1..0: n=21 med +192% pos 100% worst +52% | z>0: n=104 med +47% pos 65% worst -72%
+  Users only (squared)         rank corr z vs return -0.73 | z<-1: n=13 med +127% pos 100% worst +66% | -1..0: n=13 med +562% pos 100% worst +112% | z>0: n=105 med +48% pos 66% worst -72%
+  Time trend only              rank corr z vs return -0.60 | z<-1: n=15 med +117% pos 100% worst +37% | -1..0: n=68 med +139% pos 90% worst -34% | z>0: n=48 med -20% pos 40% worst -72%
+  Price vs 10m average         rank corr z vs return +0.03 | z<-1: n=19 med +71% pos 95% worst -13% | -1..0: n=49 med +45% pos 59% worst -72% | z>0: n=63 med +100% pos 76% worst -69%
+
+--- cheap episodes (z<-1), Metcalfe
+2015-01-31 z -1.04 price 227  lowest next 12m -1%  12m later +66%
+2015-08-31 z -1.16 price 228  lowest next 12m +0%  12m later +152%
+2015-11-30 z -1.38 price 371  lowest next 12m +0%  12m later +97%
+latest proxy z: {'Metcalfe (users x $ value)': 0.58, 'Users only (squared)': 1.38, 'Time trend only': -1.35, 'Price vs 10m average': -0.73} 2026-11-30
+share of $ volume change explained by price (12m log changes corr): 0.901
+
+--- liquidity
+
+G3 central bank assets (USD): levels corr 0.90 (time counter alone 0.94); ends 2026-11-30
+   3m changes, liquidity leading by 0..6m: 0:+0.09 1:+0.13 2:+0.20 3:+0.23 4:+0.20 5:+0.15 6:+0.12
+   12m changes, liquidity leading by 0..6m: 0:+0.30 1:+0.31 2:+0.31 3:+0.32 4:+0.31 5:+0.29 6:+0.27
+   12m changes, lag 3m, 2012-2018: +0.10
+   12m changes, lag 3m, 2019-2026: +0.44
+
+US M2: levels corr 0.93 (time counter alone 0.94); ends 2026-10-31
+   3m changes, liquidity leading by 0..6m: 0:+0.07 1:+0.10 2:+0.09 3:+0.08 4:+0.06 5:+0.08 6:+0.12
+   12m changes, liquidity leading by 0..6m: 0:+0.18 1:+0.19 2:+0.19 3:+0.19 4:+0.19 5:+0.18 6:+0.18
+   12m changes, lag 3m, 2012-2018: +0.30
+   12m changes, lag 3m, 2019-2026: +0.35
+
+Nasdaq-100 (not liquidity): levels corr 0.94 (time counter alone 0.94); ends 2026-11-30
+   3m changes, liquidity leading by 0..6m: 0:+0.32 1:+0.21 2:+0.13 3:+0.04 4:+0.00 5:-0.05 6:-0.00
+   12m changes, liquidity leading by 0..6m: 0:+0.42 1:+0.38 2:+0.33 3:+0.29 4:+0.24 5:+0.19 6:+0.16
+   12m changes, lag 3m, 2012-2018: -0.01
+   12m changes, lag 3m, 2019-2026: +0.65
+
+--- latest proxy fair value (fit on all data, 30-day inputs)
+2026-12-08 price 47490 z -0.35 implied fair value 58351
+Bitcoin high, Oct 2021: 66063.56
