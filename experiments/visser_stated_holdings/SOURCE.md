@@ -4,6 +4,9 @@ This is a log of what Visser has **said** about his own positions in public vide
 portfolio: there is no regulatory filing, and his indices are research universes, not holdings. Each entry
 is dated by the date the source was **posted**, which may be later than the date it was recorded.
 
+## 2026-12-25: Weekly video "122726" (his channel), see ../visser_weekly_2026-12-27/SOURCE.md
+- **No positions stated.** Calls long IBIT, short KRE "the trade that I like for next year" and "my trade" (47:00), without saying he has it on.
+
 ## 2026-12-17: Intra-week update "121726" (his channel), see ../visser_thursday_2026-12-17/SOURCE.md
 - **SMH (semiconductor ETF):** "I own some SMH" (07:51). Size and entry not given. First clear statement that he holds the ETF itself.
 - **Optical names:** bought "something" on a panic day just before Thanksgiving, while discussing **LAZR** (09:14). Not clear whether it was the ETF.
